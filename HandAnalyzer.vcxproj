@@ -132,26 +132,108 @@
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\opencv\build\include;C:\dev\tensorflow;
+C:\dev\tflite_build;
+C:\dev\tflite_build\flatbuffers\include
+;C:\dev\tflite_build\_deps\abseil-cpp-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\dev\tflite_build\Release;C:\opencv\build\x64\vc16\lib;C:\dev\tflite_build\pthreadpool\Release;C:\dev\tflite_build\_deps\protobuf-build\Release;C:\dev\tflite_build\_deps\flatbuffers-build\Release;C:\dev\tflite_build\_deps\farmhash-build\Release;C:\dev\tflite_build\_deps\fft2d-build\Release;C:\dev\tflite_build\_deps\gemmlowp-build\Release;C:\dev\tflite_build\_deps\cpuinfo-build\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\types\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\time\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\synchronization\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\strings\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\status\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\profiling\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\numeric\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\hash\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\flags\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\debugging\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\crc\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\container\Release;C:\dev\tflite_build\_deps\abseil-cpp-build\absl\base\Release;C:\dev\tflite_build\_deps\ruy-build\ruy\profiler\Release;C:\dev\tflite_build\_deps\ruy-build\ruy\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>opencv_world4130.lib;
+tensorflow-lite.lib;
+pthreadpool.lib;
+flatbuffers.lib;
+farmhash.lib;
+fft2d_fftsg.lib;
+fft2d_fftsg2d.lib;
+eight_bit_int_gemm.lib;
+cpuinfo.lib;
+ruy_profiler_instrumentation.lib;
+ruy_allocator.lib;
+ruy_apply_multiplier.lib;
+ruy_blocking_counter.lib;
+ruy_block_map.lib;
+ruy_context.lib
+;ruy_context_get_ctx.lib;
+ruy_cpuinfo.lib;
+ruy_ctx.lib;
+ruy_denormal.lib;
+ruy_frontend.lib;
+ruy_have_built_path_for_avx.lib;
+ruy_have_built_path_for_avx2_fma.lib;
+ruy_have_built_path_for_avx512.lib;
+ruy_kernel_arm.lib;
+ruy_kernel_avx.lib;
+ruy_kernel_avx2_fma.lib;
+ruy_kernel_avx512.lib;
+ruy_pack_arm.lib;
+ruy_pack_avx.lib;
+ruy_pack_avx2_fma.lib;
+ruy_pack_avx512.lib;
+ruy_prepacked_cache.lib;
+ruy_prepare_packed_matrices.lib;
+ruy_system_aligned_alloc.lib;
+ruy_thread_pool.lib;
+ruy_trmul.lib
+;ruy_tune.lib;
+ruy_wait.lib;
+absl_base.lib;
+absl_log_severity.lib;
+absl_malloc_internal.lib;
+absl_raw_logging_internal.lib;
+absl_spinlock_wait.lib;
+absl_strerror.lib;
+absl_throw_delegate.lib;
+absl_hashtablez_sampler.lib
+;absl_raw_hash_set.lib;
+absl_crc32c.lib;
+absl_crc_cord_state.lib;
+absl_crc_cpu_detect.lib;
+absl_crc_internal.lib;
+absl_debugging_internal.lib
+;absl_demangle_internal.lib;
+absl_stacktrace.lib;
+absl_symbolize.lib;
+absl_flags.lib;
+absl_flags_commandlineflag.lib;
+absl_flags_commandlineflag_internal.lib;
+absl_flags_config.lib;
+absl_flags_internal.lib
+;absl_flags_marshalling.lib;
+absl_flags_private_handle_accessor.lib
+;absl_flags_program_name.lib;
+absl_flags_reflection.lib;
+absl_city.lib;
+absl_hash.lib;
+absl_low_level_hash.lib;
+absl_int128.lib;
+absl_exponential_biased.lib;
+absl_status.lib;
+absl_cord.lib;
+absl_cordz_functions.lib;
+absl_cordz_handle.lib;
+absl_cordz_info.lib;
+absl_cord_internal.lib;
+absl_strings.lib;
+absl_strings_internal.lib;
+absl_string_view.lib;
+absl_str_format_internal.lib;
+absl_graphcycles_internal.lib;
+absl_kernel_timeout_internal.lib;
+absl_synchronization.lib;
+absl_civil_time.lib;
+absl_time.lib;
+absl_time_zone.lib;
+absl_bad_optional_access.lib;
+absl_bad_variant_access.lib;
+$(CoreLibraryDependencies);%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
-  <ItemGroup>
-    <ClCompile Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\Calibration.cpp" />
-    <ClCompile Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\Drawing.cpp" />
-    <ClCompile Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\FingerAnalysis.cpp" />
-    <ClCompile Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\FingerAngles.cpp" />
-    <ClCompile Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\FingerSmoother.cpp" />
-    <ClCompile Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\HandSegmentation.cpp" />
-    <ClCompile Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\main.cpp" />
-    <ClCompile Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\MathUtils.cpp" />
-    <ClCompile Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\MediaPipeDetector.cpp" />
-  </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\Calibration.hpp" />
     <ClInclude Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\Drawing.hpp" />
@@ -162,7 +244,26 @@
     <ClInclude Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\HandTypes.hpp" />
     <ClInclude Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\Landmark.hpp" />
     <ClInclude Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\MathUtils.hpp" />
-    <ClInclude Include="..\..\..\..\Desktop\HandAnalyzer_Splitted\MediaPipeDetector.hpp" />
+    <ClInclude Include="MediaPipeDetector.hpp" />
+    <ClInclude Include="NativeHandDetector.hpp" />
+    <ClInclude Include="PalmDetectionTypes.hpp" />
+    <ClInclude Include="PalmDetector.hpp" />
+    <ClInclude Include="TFLiteModel.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Calibration.cpp" />
+    <ClCompile Include="Drawing.cpp" />
+    <ClCompile Include="FingerAnalysis.cpp" />
+    <ClCompile Include="FingerAngles.cpp" />
+    <ClCompile Include="FingerSmoother.cpp" />
+    <ClCompile Include="HandLandmarkDetector.cpp" />
+    <ClCompile Include="HandSegmentation.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="MathUtils.cpp" />
+    <ClCompile Include="MediaPipeDetector.cpp" />
+    <ClCompile Include="NativeHandDetector.cpp" />
+    <ClCompile Include="PalmDetector.cpp" />
+    <ClCompile Include="TFLiteModel.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
